@@ -1,0 +1,64 @@
+ /* Light mode (default) */
+ .app.light {
+   background-color: #ffffff;
+   color: #000000;
+   min-height: 100vh;
+   transition: all 0.3s ease;
+ }
+
+ /* Dark mode */
+ .app.dark {
+   background-color: #1a1a1a;
+   color: #ffffff;
+   min-height: 100vh;
+   transition: all 0.3s ease;
+ }
+
+ .app-container {
+   max-width: 1200px;
+   margin: 0 auto;
+   padding: 20px;
+ }
+
+ .header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 30px;
+   padding: 20px;
+   border-radius: 10px;
+   background-color: inherit;
+ }
+
+ h1 {
+   margin: 0;
+   font-size: 2rem;
+ }
+
+ .main-content {
+   display: grid;
+   grid-template-columns: 250px 1fr;
+   gap: 30px;
+ }
+
+ .sidebar {
+   padding: 20px;
+   border-radius: 10px;
+   background-color: rgba(0, 0, 0, 0.05);
+ }
+
+ .products-section {
+   padding: 20px;
+ }
+
+ .product-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+   gap: 20px;
+   margin-top: 20px;
+ }
+
+ /* Dark mode adjustments */
+ .app.dark .sidebar {
+   background-color: rgba(255, 255, 255, 0.05);
+ }
